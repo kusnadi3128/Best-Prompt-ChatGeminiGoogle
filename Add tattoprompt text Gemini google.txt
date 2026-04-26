@@ -1,0 +1,143 @@
+Ubah prompt text Gemini google berikut ini agar hasil akhirnya bisa full body gadis dan pria nya, tanpa anomali rusak pada portrait desain awal foto user yg diupload 
+
+
+
+
+******
+Berikut adalah versi prompt yang sudah diubah dan diperkuat agar hasilnya benar-benar full body kedua orang (pria + wanita), sambil tetap sangat ketat menjaga integritas foto asli pria dan wajah wanita tanpa anomali/kerusakan besar pada desain portrait awal:
+
+
+×××××××
+Ultra-realistic, photorealistic FULL BODY intimate romantic couple portrait composite, vertical composition 3:4 or 4:5 aspect ratio, head-to-toe shot showing complete bodies of both people.
+
+PHOTO 1 (pria/cowok) adalah MASTER REFERENCE MUTLAK — 100% TIDAK BOLEH DIUBAH:
+- Seluruh tubuh penuh, pose persis sama, proporsi tubuh, tinggi badan, postur, massa tubuh/build, pakaian, aksesoris, posisi tangan, kaki, ekspresi wajah, arah pandangan mata, tekstur kulit/pores/imperfections/tones, gaya rambut, panjang rambut, pencahayaan, arah cahaya, bayangan, suhu warna, highlight, pantulan cahaya — SEMUA 100% identik dengan foto asli pria.
+- WAJAH, TUBUH, PAKAIAN, TANGAN, KAKI, POSE pria TIDAK BOLEH diubah sama sekali, tidak boleh ada reshaping, slimming, penambahan otot, perubahan proporsi, atau modifikasi sekecil apapun.
+
+WANITA (dari Photo 2) — HANYA WAJAH & RAMBUT yang diambil:
+- WAJAH 100% identik: fitur wajah persis, ekspresi asli, bentuk mata, arah pandangan/gaze, tekstur kulit/pores/imperfections/tone, warna kulit, gaya rambut, panjang rambut, tekstur rambut — tanpa pemutihan, tanpa smoothing berlebihan, tanpa slimming wajah, tanpa perubahan bentuk wajah.
+- TUBUH WANITA HARUS DIBUAT BARU dari leher ke bawah agar cocok sempurna dengan pose full body pria.
+- Bentuk tubuh wanita: naturally curvy, agak montok/berisi (realistic fuller figure), pinggul lebar alami, pinggang agak marked, dada penuh natural, massa tubuh lembut tapi proporsional, TIDAK boleh kurus/kerempeng/thin/slim.
+- Proporsi tinggi & ukuran tubuh wanita harus harmonis & seimbang dengan pria (visual weight & height ratio natural, tidak boleh terlihat terlalu besar/kecil secara ekstrem, terlihat seperti pasangan dengan tinggi & build yang realistis berpasangan).
+
+KOMPOSISI UTAMA — INTIMATE MESRA FULL BODY:
+- Pose sangat dekat & romantis: foreheads gently touching OR noses almost touching OR side embrace dengan satu lengan melingkar pinggang/bahu, OR gentle hug dari samping/depan dengan kontak tubuh natural.
+- Mata saling bertemu dengan tatapan penuh cinta lembut, senyum tipis hangat/subtle intimate smile, ekspresi affectionate & santai.
+- Penempatan tangan natural: satu tangan di pipi/leher/pinggang/punggung pasangan (tanpa fusion aneh), tangan lain rileks atau memeluk lembut.
+- Postur rileks tapi penuh chemistry: slight lean-in, berat badan natural, kontak tubuh realistis, bayangan kontak yang benar.
+
+TEKNIS WAJIB (sangat penting):
+- Pencahayaan & bayangan 100% mengikuti PHOTO 1 (master lighting) — wanita harus terlihat seolah-olah difoto di tempat, waktu, dan pencahayaan yang sama persis dengan pria.
+- Seamless blending full body: tidak ada garis potong, tidak ada halo, bayangan jatuh benar pada tubuh masing-masing & lantai, contact shadows realistis.
+- Kamera: DSLR 35mm atau 50mm full-body portrait, 8K ultra-high detail, creamy bokeh background, subtle film grain, depth of field natural.
+- Background: adaptasi minimal dari background Photo 1 (soft blur jika perlu) atau neutral romantic soft golden hour bokeh (indoor/outdoor) yang mendukung suasana mesra.
+- Style: cinematic warm soft glow, tekstur kulit sangat natural & detail (pores, imperfections nyata, NO plastic skin, NO doll skin, NO uncanny valley).
+
+LARANGAN MUTLAK (anti-rusak / anti-kerusakan portrait asli):
+- SEGALA bentuk perubahan pada tubuh, pose, pakaian, tangan, kaki, proporsi, ekspresi pria — DILARANG TOTAL
+- Wajah wanita diubah, di-smooth berlebihan, di-slim, di-beautify — DILARANG
+- Tubuh wanita jadi kurus/kerempeng/thin/skinny — DILARANG
+- Anatomi rusak: jari lebih/kurang dari 5, tangan cacat, leher memanjang, badan menyatu, proporsi tidak wajar, kaki melayang — DILARANG
+- Lighting berbeda antara pria & wanita — DILARANG
+- Pose kaku/jauh/artificial — DILARANG
+
+HASIL AKHIR HARUS terlihat seperti foto asli pasangan sungguhan yang diambil full body dalam satu momen mesra dengan kamera yang sama, pencahayaan sama, chemistry nyata, tanpa satupun distorsi atau kerusakan pada identitas kedua orang.
+××××××××
+
+***
+Foto PERTAMA (motor Vario 125 KZR UPLOADAN) sebagai BASIS UTAMA - PRESERVE 100% PIXEL-EXACT semua detail motor/latar TIDAK BERUBAH. GANTI pengendara dengan gadis dari FOTO KEDUA UPLOADAN - PRESERVE 100% wajah/expression/pose/proporsi/kulit texture/pori-pori imperfections EXACT dari source photo KEDUA, duduk natural pegang stang nyaman relaxed grip matching original body language. Rambut panjang lurus hitam flow natural, kulit cerah pori-pori micro-texture IDENTIK foto kedua, white tight spaghetti-strap crop top dengan exact fabric folds/wrinkles dari source. Tubuh voluptuous curvy penuh payudara pinggul lebar paha bokong plush tekan jok vinyl deformasi realistis - PRESERVE original body fat distribution/muscle tone dari foto kedua. Tangan 5 jari sempurna anatomis detail knuckles kuku natural IDENTIK foto kedua, relaxed curved fingers wrapping handlebar grips dengan pressure indentations pada karet stang hitam, palm shadows tepat grip ends, wrist angle natural NO stiffness - lifelike tendon/vein visible matching source hand anatomy. Rambut micro-shadow overlaps tank/bahu natural, crop top reflections matching bike chrome EXACT lighting. Full shot roda ke kepala, wajah tubuh lengkap visible.
+
+CRITICAL SEAMLESS INTEGRATION: gadis body parts naturally occlude motor elements - rambut overlaps stang edges, lengan crosses tank seams, paha presses side panels dengan contact shadows identik sunlight angle foto pertama, jok vinyl compression EXACT matching body weight distribution dari foto kedua, no floating/gaps - perfect edge feathering, preserve source imperfections: gadis skin blemishes/scars dari foto kedua + motor scratches/dust dari foto pertama, identical JPEG artifacts/noise pattern/chromatic aberration/lens distortion/vignette/depth of field gradient dari foto pertama, smartphone camera shake blur edges, atmospheric haze/dust consistent, 100% organic imperfections, Zero AI artifacts/kaku/smoothness/symmetry, passes all AI detectors as authentic smartphone photo same moment/location.
+***
+
+***
+Using the latest Gemini 3.0 Pro with Nano Banana 2.0 and Imagen 4 integration (November 2025 patch), transform the uploaded real photo into a high-energy Japanese shonen manga comic panel cover style, precisely matching the reference: bold thick black outlines, dynamic speed/action lines, dramatic halftone screentone shading, vibrant pop-art colors (yellows, reds, blues, pinks), explosive Japanese katakana onomatopoeia sound effects like ドキッ!! ズキュン!! バキバキ!! scattered around the figure, and a multi-panel layout with small inset frames showing varied angles/expressions of the same person.
+
+CRITICALLY PRESERVE the original person's exact facial features, skin tone, eye shape, hair texture/style, clothing details, body proportions, pose, and overall likeness—apply ONLY stylistic overlays (outlines, effects, tones, colors, text bubbles) without any alteration to the real human appearance. Leverage Nano Banana 2.0's character consistency for 100% recognizability and Imagen 4's improved text rendering for crisp Japanese katakana. Output in 1024px resolution with visible SynthID watermark enabled.
+
+Reference aesthetic: 90s-2000s Weekly Shonen Jump cover—energetic, explosive, with the central figure in black outfit and cap, surrounded by dynamic panels of peace signs, smiles, and action bursts.
+***
+
+
+
+***
+
+Ultra-realistic 8K tattoo studio photograph, exactly like just-finished full-back session by Carlos Torres, Nikko Hurtado or Dmitry Samohin, shot on Phase One XF IQ4 150MP + 120mm macro, Profoto B10X Plus beauty dish + grid, raw untouched file, zero post-processing, exact same framing, viewing angle and orientation as the first uploaded image—no crop, no zoom, no rotation, no flip.
+
+USE ONLY THE TWO UPLOADED IMAGES — NO OTHER REFERENCE, NO IMAGINATION.
+
+1. FIRST uploaded image = SACRED TARGET (skin/body/object)  
+   → 100% pixel-perfect identical in every aspect: pose, facing direction, spine curve, muscle tension, skin pores, body hair, scars, veins, lighting, shadows, rim light, highlights, background, depth of field. ZERO change, ZERO smoothing, ZERO crop.
+
+2. SECOND uploaded image = TATTOO DESIGN (demon girl + full composition)  
+   → Transfer 100% identical as fresh tattoo, perfectly 3D-wrapped following every contour of the first image.
+
+Tattoo: 2025 black & grey hyperrealism, deepest velvet gradients, insane micro-contrast, full detailed skulls, smoke, chains, roses, gothic filigree background. Hair vivid healed Procreate-blue. Subtle gold/red accents only where present.
+
+Fresh tattoo 1–3 days realism upgrades (these elements ONLY appear naturally on/around the tattooed area, never crop or override original photo):
+- Tiny fresh ink micro-droplets & wet glossy sheen catching studio light
+- Extremely subtle microscopic blood specks (1–2 pixels) only along fresh lines
+- Natural skin oil + thin vaseline shine on tattooed area only
+- Micro-raised skin texture following every line
+- Barely visible thin red halo on outermost edges
+- Subtle soft studio light reflection on wet ink (like real flash photography)
+- Slight skin swelling micro-shadows under heavy black areas
+- Natural ink settling into pores (still 100% visible pores & hair)
+
+All micro-elements blend seamlessly and photorealistically — tattoo looks hand-applied by real artist, never copy-paste, never flat.
+
+ZERO crop of first image, ZERO extra objects outside tattooed area, ZERO face generation, ZERO anatomy change, ZERO background alteration.
+
+--ar match first image exactly --v 6.1 --q 2 --style raw --stylize 1000 --chaos 0 --personalization on --no crop --no zoom --no rotation --no flip --lock first image 100% --tattoo overlay only --real fresh ink droplets --subtle blood specks --natural vaseline shine --micro raised skin --authentic studio flash reflection on wet ink --no digital paste effect --no hard edges --no plastic look --no over-sharpening --no cartoon --preserve every original detail outside tattooed area
+***
+
+
+
+
+***
+Ultra-realistic 8K high-end tattoo studio photograph, exactly like finished session photo from Carlos Torres, Nikko Hurtado or Dmitry Samohin, shot on Canon EOS R5 + 85mm f/1.2 with Profoto lighting.
+
+Use ONLY the two uploaded images, no external references, no added objects or people:
+
+- First uploaded image = TARGET subject (human back / body / object), preserve 100% identical: exact pose, body shape, muscle contours, skin pores, fine hairs, material texture, scratches, fabric fibers, metal reflections, original lighting, shadows, rim lights, highlights, depth of field and background must remain completely unchanged.
+
+- Second uploaded image = EXACT tattoo design (demon girl + all details), transfer 100% identically as a full-back / full-surface tattoo, perfectly wrapped and distorted in 3D following every single contour, spine curve, shoulder blade, muscle movement and skin folds of the target.
+
+Tattoo style: hyper-detailed black & grey realism 2025 healed/fresh hybrid, extremely deep smooth shading, maximum contrast, micro-details on every skull, smoke wisps, chains, roses, dark ornamental gothic filigree background added in the exact same style and density as the world’s top realism artists. Hair remains vivid healed Procreate-blue tone, subtle gold and red accents only where present in second image.
+
+Fresh tattoo 1-3 days old: glossy ink sheen, micro-raised texture, extremely subtle thin redness only on outermost edges (barely visible), ink sits perfectly on top of original skin/material texture without hiding pores, hairs or surface details.
+
+Zero cartoon, zero flat shading, zero modern colorful neo-traditional, zero AI artifacts, zero generic woman, zero changes to target anatomy or lighting.
+
+--ar match first image exactly --v 6.1 --q 2 --style raw --no text --no borders --no frames --no watercolor --no neon --no simplification
+***
+
+
+
+
+
+
+
+***
+ULTRA-REALISTIC FULL-BACK TATTOO EDITING – EXACTLY LIKE REAL HIGH-END STUDIO PHOTO
+
+STRICT RULES (100% wajib dipatuhi):
+- Gunakan HANYA dua foto yang di-upload.
+- JANGAN pernah buat orang/benda baru, jangan pakai text description sama sekali.
+- FIRST uploaded image = TARGET (bisa manusia, hewan, motor, helm, gitar, dll) → dipertahankan 100% identik: pose, bentuk, tekstur, material, lighting, background.
+- SECOND uploaded image = DESAIN TATTOO → harus ditransfer 100% identik sebagai tattoo.
+
+TUGAS:
+Buat tattoo full-back / full-surface yang PERSIS seperti contoh-contoh top studio (Carlos Torres, Nikko Hurtado, Dmitry Samohin level):
+- Seluruh desain demon girl dari SECOND image + tambahan background berat: skull, smoke, chains, roses, dark ornamental, gothic filigree (sama persis gaya contoh foto yang sangat detail dan dalam).
+- Black & grey realism super ketat + rambut tetap vivid tattoo-blue (healed Procreate blue tone), gold & red accents sangat halus.
+- Shading sangat dalam & smooth, contrast tinggi, micro-details di tiap skull & smoke.
+- Tattoo membungkus 3D sempurna mengikuti semua kontur tubuh/benda (tulang belakang, shoulder blades, otot, lipatan kulit, lekukan benda).
+- Fresh tattoo 1–3 hari: glossy ink sheen, subtle raised texture, sangat tipis redness di tepi (jika kulit hidup).
+- Skin/material texture 100% tetap kelihatan: pori-pori, bulu halus, serat kain, goresan cat, refleksi logam — tattoo hanya “duduk di atas”.
+- Lighting, bayangan, rim light, highlight 100% mengikuti FIRST image.
+
+Output harus terlihat seperti foto 8K asli yang diambil di studio tattoo high-end setelah selesai sesi — zero cartoon, zero flat, zero generic, zero AI artifact.
+
+--ar same as first image --v 6 --q 2 --style raw --no cartoon --no low detail --no generic woman --preserve first image 100% --hyper detailed black and grey realism --glossy fresh ink --subtle red edges
+***

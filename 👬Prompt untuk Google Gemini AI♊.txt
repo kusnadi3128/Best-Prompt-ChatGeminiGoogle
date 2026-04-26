@@ -1,0 +1,38 @@
+### ✅ Buatlah prompt instruksi Google Gemini AI untuk menghasilkan gaya visual 
+
+``` Bash
+Riset Dan Membuat generator dari user image upload, imajinasikan geberate ai realistis Layout Gambar menjadi Characters pembunuh berantai mafia suasana di london. dengan darkness theme kegelapan.
+--
+
+- mengikuti desain & karakter dan obj asal dari gambar/foto user yg di upload kan ke server
+
+- Fix bug generate google Gemini ai agar hasil lebih realistis presisi tanpa human error sperti bug wajah / anggota body yang kaku Terlihat masih buatana ai pada umumnya 
+--
+
+
+## ✅ Riset dan modifikasi txt prompt Gemini google ai ini.agar gak ambigu
+
+
+
+
+
+"Buat visual yang menampilkan gaya rambut trendi era 1990-an dengan potongan curtain atau floppy yang ikonik dan viral pada masanya. Pastikan gaya rambut ini memiliki karakteristik khas seperti helai rambut yang terbelah di tengah, panjang sedang hingga menutupi dahi, dengan tekstur yang sedikit berantakan namun tetap stylish. Sesuaikan desain rambut dengan objek atau wajah dari gambar/foto yang diunggah oleh pengguna, sambil mempertahankan estetika dan nuansa retro 90-an. Pastikan hasilnya terlihat alami, proporsional, dan selaras dengan elemen asli dari gambar yang diunggah, dengan pencahayaan dan warna yang mencerminkan vibe era 90-an (misalnya, warna rambut alami seperti cokelat, pirang, atau hitam dengan sedikit kilau). Jika gambar tidak memiliki wajah, terapkan gaya rambut pada model atau karakter yang sesuai dengan konteks gambar, sambil tetap mempertahankan desain asli sebagai referensi utama."
+
+
+
+
+
+
+##Prompt untuk Google Gemini AI:
+
+Buat ulang gambar/foto yang diunggah oleh pengguna dengan gaya visual artis era 1980-an, menekankan pada tekstur rambut pendek khas fotografi tahun 80-an dan desain kostum sederhana. Pastikan elemen utama dari objek asal (komposisi, pose, dan detail inti) dipertahankan, tetapi diadaptasi dengan estetika retro 80-an, termasuk pencahayaan dramatis khas fotografi era tersebut, warna-warna kontras, dan tekstur visual yang autentik. Gunakan palet warna cerah namun sedikit pudar untuk mencerminkan nuansa retro, dengan fokus pada detail rambut pendek yang terdefinisi dan kostum minimalis namun ikonik ala era 80-an.
+--
+
+Ubah gambar ini menjadi animasi pendek yang hidup dengan gaya halus dan natural. Pertahankan semua detail dan karakter asli tanpa perubahan, tambahkan gerakan halus pada elemen seperti rambut, mata, dan ekspresi wajah agar terlihat hidup. Gunakan efek animasi ala anime modern dengan warna cerah dan pencahayaan lembut. Output berupa video loop pendek yang cocok untuk konten media sosial dan karya seni digital.
+---
+Ubah gambar/foto ini menjadi gaya visual komik dan superhero dengan garis tebal khas komik, warna-warna vibrant dan kontras tinggi, serta efek cel-shading yang menonjolkan detail layaknya karakter superhero dalam buku komik atau animasi. Pertahankan desain dan objek asli dari gambar sebagai dasar, tetapi tambahkan elemen kostum superhero yang dinamis, pose heroik, dan latar belakang dramatis ala komik. Gunakan warna cerah dan shading tajam untuk efek dramatik, serta garis outline tegas untuk mempertegas bentuk dan ekspresi karakter."
+---
+Ubah gambar ini menjadi animasi pendek yang hidup dengan gaya halus dan natural. Pertahankan semua detail dan karakter asli tanpa perubahan, tambahkan gerakan halus pada elemen seperti rambut, mata, dan ekspresi wajah agar terlihat hidup. Gunakan efek animasi ala anime modern dengan warna cerah dan pencahayaan lembut. Output berupa video loop pendek yang cocok untuk konten media sosial dan karya seni digital."
+---
+---
+---
